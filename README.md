@@ -22,3 +22,7 @@ Keep the storyboard, character references, shot IDs, and acceptance criteria. Us
 5. **Send** leaves an idea or moment worth sharing.
 
 Record which check needs work, revise the affected beat, and preserve the best version and the user's decisions for the next pass.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
