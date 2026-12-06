@@ -5,6 +5,8 @@ Two reusable Codex skills developed while making *Pip’s Last Light*.
 - [Character Film Production](character-film-production/SKILL.md) takes a film from story and storyboard through voice, score, editing, and delivery.
 - [Muse Shot Production](muse-shot-production/SKILL.md) covers approved reference images, scene plates, motion prompts, continuity, and selecting usable takes.
 
+[Watch the tutorial and film on YouTube](https://youtu.be/sCz7wMe30bU).
+
 ## Start a project
 
 Make the two skill folders available to Codex as local skills. Start with Character Film Production, supply your story idea and existing materials, and specify the intended runtime, output location, and generator. Use Muse Shot Production for Muse auditions and shot batches. The skills provide instructions and templates. Generation access and rendering tools come from your working environment.
